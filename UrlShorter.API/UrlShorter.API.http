@@ -1,0 +1,6 @@
+@UrlShorter.API_HostAddress = http://localhost:5208
+
+GET {{UrlShorter.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

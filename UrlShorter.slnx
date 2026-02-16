@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="UrlShorter.API/UrlShorter.API.csproj" />
+  <Project Path="UrlShorter.Core/UrlShorter.Core.csproj" />
+  <Project Path="UrlShorter.Infrastructure/UrlShorter.Infrastructure.csproj" />
+  <Project Path="UrlShorter.Services/UrlShorter.Services.csproj" />
+</Solution>
